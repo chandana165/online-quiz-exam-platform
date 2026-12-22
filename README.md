@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Online Quiz and Exam Platform – Member 1 (Student & Quiz Management)
 
 This package contains the Student Module:
@@ -62,5 +62,4 @@ Frontend: http://localhost:5173
 - This is a development starter, not a production-hardened examination system. Add server-side exam-window enforcement, attempt limits, audit logs, rate limiting, HTTPS, and stronger token management before real use.
 =======
 # online-quiz-exam-platform
-Online Quiz and Exam Platform using React.js, Java Spring Boot and MySQL.
->>>>>>> origin/main
+Online Quiz and Exam Platform using React.js, Java Spring Boot and MySQL
